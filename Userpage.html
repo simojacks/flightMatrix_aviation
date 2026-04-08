@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+
+    
+</head>
+
+<body>
+    <!-- Side Navigation Menu -->
+    <div class="sidebar" style="position: fixed; left: 0; top: 0; width: 280px; height: 100vh; background: linear-gradient(135deg, #f8fafc, #ffffff); border-right: 2px solid #00d9ff; box-shadow: 2px 0 16px rgba(10, 61, 98, 0.12); z-index: 1000; overflow-y: auto; padding-top: 20px;">
+        <!-- Brand Section -->
+        <div style="padding: 0 20px 30px 20px; border-bottom: 2px solid rgba(0, 217, 255, 0.2); margin-bottom: 30px;">
+            <a href="Userpage.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0a3d62; font-weight: 700; font-size: 1.1rem; transition: all 0.3s ease;">
+                <div style="width: 45px; height: 45px; background: linear-gradient(135deg, #0a3d62, #1e5f8a); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #00d9ff; font-size: 1.5rem; box-shadow: 0 4px 12px rgba(0, 217, 255, 0.2);">
+                    ✈
+                </div>
+                <div>
+                    <div style="font-size: 0.8rem; color: #3498db; font-weight: 600;">FlightMatrix</div>
+                    <div style="font-size: 0.7rem; color: #999;">Aviation</div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav style="padding: 0 15px;">
+            <ul style="list-style: none; margin: 0; padding: 0;">
+                <li style="margin-bottom: 10px;">
+                    <a href="Userpage.html" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: #0a3d62; text-decoration: none; font-weight: 600; border-radius: 10px; transition: all 0.3s ease; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db;">
+                        <i class="fas fa-home" style="font-size: 1.2rem; color: #3498db;"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="book_flight.php" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: #555; text-decoration: none; font-weight: 600; border-radius: 10px; transition: all 0.3s ease; border-left: 4px solid transparent;">
+                        <i class="fas fa-plus-circle" style="font-size: 1.2rem; color: #3498db;"></i>
+                        <span>Book Flight</span>
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="my_tickets.php" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: #555; text-decoration: none; font-weight: 600; border-radius: 10px; transition: all 0.3s ease; border-left: 4px solid transparent;">
+                        <i class="fas fa-ticket-alt" style="font-size: 1.2rem; color: #3498db;"></i>
+                        <span>My Tickets</span>
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="bookings1.php" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: #555; text-decoration: none; font-weight: 600; border-radius: 10px; transition: all 0.3s ease; border-left: 4px solid transparent;">
+                        <i class="fas fa-check-circle" style="font-size: 1.2rem; color: #3498db;"></i>
+                        <span>Completed Bookings</span>
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="rprofile.php" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: #555; text-decoration: none; font-weight: 600; border-radius: 10px; transition: all 0.3s ease; border-left: 4px solid transparent;">
+                        <i class="fas fa-user-circle" style="font-size: 1.2rem; color: #3498db;"></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px; border-top: 2px solid rgba(0, 217, 255, 0.2); padding-top: 15px;">
+                    <a href="loginasrs.php" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: #d9534f; text-decoration: none; font-weight: 600; border-radius: 10px; transition: all 0.3s ease; border-left: 4px solid transparent;">
+                        <i class="fas fa-sign-out-alt" style="font-size: 1.2rem; color: #d9534f;"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+
+        <!-- Main Content -->
+        <div class="main-content" style="background: linear-gradient(135deg, #ffffff, #f8fafc); padding: 40px; margin-left: 280px;">
+            <!-- Page Header -->
+            <div class="page-header" style="background: linear-gradient(135deg, #0a3d62, #1e5f8a); padding: 40px 30px; border-radius: 16px; margin-bottom: 40px; box-shadow: 0 8px 25px rgba(10, 61, 98, 0.15); border-left: 6px solid #00d9ff;">
+                <h1 style="color: #fff; margin: 0; font-size: 2.2rem; font-weight: 700; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);">✈️ Your Travel Journey</h1>
+                <p style="color: rgba(255, 255, 255, 0.9); margin: 10px 0 0 0; font-size: 1.05rem;">Manage your bookings and flights in one place</p>
+            </div>
+
+            <!-- Quick Workflow Guide -->
+            <div class="workflow-section" style="background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(30, 95, 138, 0.08)); border: 2px solid #cce5ff; border-radius: 16px; padding: 30px; margin-bottom: 45px; box-shadow: 0 4px 15px rgba(52, 152, 219, 0.1);">
+                <div class="workflow-title" style="font-size: 1.4rem; font-weight: 700; color: #0a3d62; margin-bottom: 25px; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-route" style="color: #3498db; font-size: 1.3rem;"></i>How to Book Your Flight
+                </div>
+                <div class="workflow-steps" style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 15px;">
+                    <div class="workflow-step" style="display: flex; flex-direction: column; align-items: center;">
+                        <div class="step-number" style="width: 50px; height: 50px; background: linear-gradient(135deg, #3498db, #2980b9); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.3rem; box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);">1</div>
+                        <div class="step-label" style="margin-top: 10px; color: #0a3d62; font-weight: 600; text-align: center; font-size: 0.9rem;">Book Flight</div>
+                    </div>
+                    <div class="workflow-arrow" style="color: #3498db; font-size: 1.5rem; margin: 0 10px;">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="workflow-step" style="display: flex; flex-direction: column; align-items: center;">
+                        <div class="step-number" style="width: 50px; height: 50px; background: linear-gradient(135deg, #3498db, #2980b9); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.3rem; box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);">2</div>
+                        <div class="step-label" style="margin-top: 10px; color: #0a3d62; font-weight: 600; text-align: center; font-size: 0.9rem;">Select Seat</div>
+                    </div>
+                    <div class="workflow-arrow" style="color: #3498db; font-size: 1.5rem; margin: 0 10px;">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="workflow-step" style="display: flex; flex-direction: column; align-items: center;">
+                        <div class="step-number" style="width: 50px; height: 50px; background: linear-gradient(135deg, #3498db, #2980b9); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.3rem; box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);">3</div>
+                        <div class="step-label" style="margin-top: 10px; color: #0a3d62; font-weight: 600; text-align: center; font-size: 0.9rem;">Make Payment</div>
+                    </div>
+                    <div class="workflow-arrow" style="color: #3498db; font-size: 1.5rem; margin: 0 10px;">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="workflow-step" style="display: flex; flex-direction: column; align-items: center;">
+                        <div class="step-number" style="width: 50px; height: 50px; background: linear-gradient(135deg, #3498db, #2980b9); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.3rem; box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);">4</div>
+                        <div class="step-label" style="margin-top: 10px; color: #0a3d62; font-weight: 600; text-align: center; font-size: 0.9rem;">Get Ticket</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Operations Grid -->
+            <h2 style="color: #0a3d62; font-weight: 900; margin: 45px 0 30px; font-size: 1.9rem; letter-spacing: 0.5px; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-tasks" style="color: #3498db; font-size: 1.8rem;"></i> Start Your Booking Now
+            </h2>
+
+            <div class="operations-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 45px;">
+                <!-- Step 1: Add Bookings -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #3498db; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">Add Bookings</h3>
+                    <p style="color: #666; margin-bottom: 20px; line-height: 1.6; font-size: 0.95rem;">Start the booking flight process by entering your destination and arrival cities</p>
+                    <a href="book_flight.php" class="btn-operation" style="background: linear-gradient(135deg, #3498db, #2980b9); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-plus"></i> Add Booking
+                    </a>
+                </div>
+
+                <!-- Step 2: Book Seats -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #3498db; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">Choose Your Seats</h3>
+                    <p style="color: #666; margin-bottom: 20px; line-height: 1.6; font-size: 0.95rem;">View available seats and select your preferred seating. Choose aisle, window, or middle seats</p>
+                    <a href="view_seats.php" class="btn-operation" style="background: linear-gradient(135deg, #3498db, #2980b9); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-search"></i> View & Book Seats
+                    </a>
+                </div>
+
+                <!-- Step 3: Make Payment -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #3498db; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">Complete Payment</h3>
+                    <p style="color: #666; margin-bottom: 20px; line-height: 1.6; font-size: 0.95rem;">Pay for your selected seats using our secure payment system.</p>
+                    <a href="payment.php" class="btn-operation" style="background: linear-gradient(135deg, #3498db, #2980b9); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-wallet"></i> Make Payment
+                    </a>
+                </div>
+
+                <!-- Step 4: Get Ticket -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #3498db; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">Download Your Ticket</h3>
+                    <p style="color: #666; margin-bottom: 20px; line-height: 1.6; font-size: 0.95rem;">Get your digital boarding pass with QR code. Keep it for airport check-in and boarding</p>
+                    <a href="my_tickets.php" class="btn-operation" style="background: linear-gradient(135deg, #3498db, #2980b9); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-download"></i> Get Ticket Pass
+                    </a>
+                </div>
+            </div>
+
+            <!-- Additional Options -->
+            <h2 style="color: #0a3d62; font-weight: 900; margin: 45px 0 30px; font-size: 1.9rem; letter-spacing: 0.5px; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-cog" style="color: #3498db; font-size: 1.8rem;"></i> Account & Support
+            </h2>
+
+            <div class="operations-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 45px;">
+                <!-- My Account -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #3498db; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">My Account</h3>
+                    <a href="rprofile.php" class="btn-operation" style="background: linear-gradient(135deg, #3498db, #2980b9); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-edit"></i> Edit Profile
+                    </a>
+                </div>
+
+                <!-- View All Bookings -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #3498db; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-list-check"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">Completed Bookings</h3>
+                    <a href="bookings1.php" class="btn-operation" style="background: linear-gradient(135deg, #3498db, #2980b9); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-check"></i> View Bookings
+                    </a>
+                </div>
+
+                <!-- Logout -->
+                <div class="operation-card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; padding: 30px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.35s ease; position: relative; overflow: hidden;">
+                    <div class="operation-card-icon" style="font-size: 3rem; color: #d9534f; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </div>
+                    <h3 style="color: #0a3d62; font-weight: 700; margin-bottom: 12px; font-size: 1.2rem;">Logout</h3>
+                    <a href="loginasrs.php" class="btn-operation" style="background: linear-gradient(135deg, #d9534f, #c9302c); color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-power-off"></i> Logout
+                    </a>
+                </div>
+            </div>
+
+            <!-- Info Cards -->
+            <div class="row" style="margin-top: 45px; margin-bottom: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.3s ease;">
+                        <div class="card-header" style="background: linear-gradient(135deg, #52c41a, #389e0d); color: white; padding: 18px 20px; font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-info-circle" style="font-size: 1.2rem;"></i> Easy Steps
+                        </div>
+                        <div class="card-body" style="padding: 20px;">
+                            <p style="color: #555; margin: 0; line-height: 1.6; font-size: 0.95rem;">Follow our simple 4-step process: Add bookings → Pick seats → Pay → Get your ticket. Quick and easy!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.3s ease;">
+                        <div class="card-header" style="background: linear-gradient(135deg, #fa8c16, #d48806); color: white; padding: 18px 20px; font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-shield-alt" style="font-size: 1.2rem;"></i> Secure & Safe
+                        </div>
+                        <div class="card-body" style="padding: 20px;">
+                            <p style="color: #555; margin: 0; line-height: 1.6; font-size: 0.95rem;">Your bookings are fully protected with encryption. Your personal details and payments are 100% safe with us.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card" style="background: linear-gradient(135deg, #fff, #f8fafc); border: 2px solid #e0e7f1; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transition: all 0.3s ease;">
+                        <div class="card-header" style="background: linear-gradient(135deg, #1890ff, #0050b3); color: white; padding: 18px 20px; font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-question-circle" style="font-size: 1.2rem;"></i> Need Help?
+                        </div>
+                        <div class="card-body" style="padding: 20px;">
+                            <p style="color: #555; margin: 0; line-height: 1.6; font-size: 0.95rem;">Contact our support team 24/7 at support@flightmatrix.com or use the help section in the sidebar menu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <style>
+        /* Sidebar Navigation Hover Effects */
+        .sidebar a:hover {
+            background-color: rgba(52, 152, 219, 0.15) !important;
+            color: #0a3d62 !important;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(52, 152, 219, 0.1);
+        }
+
+        .sidebar a[href="Userpage.html"] {
+            background: rgba(52, 152, 219, 0.1) !important;
+            border-left: 4px solid #3498db !important;
+            color: #0a3d62 !important;
+            font-weight: 700;
+        }
+
+        /* Operation Cards Hover Effects */
+        .operation-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(52, 152, 219, 0.15) !important;
+            border-color: #3498db !important;
+        }
+
+        /* Button Hover Effects */
+        .btn-operation:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(52, 152, 219, 0.3);
+        }
+
+        /* Info Cards Hover Effects */
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(52, 152, 219, 0.15) !important;
+        }
+
+        /* Workflow Section Responsiveness */
+        @media (max-width: 1024px) {
+            .workflow-steps {
+                flex-wrap: wrap;
+            }
+            
+            .operation-card {
+                grid-column: span auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 250px !important;
+            }
+
+            .main-content {
+                margin-left: 250px !important;
+                padding: 20px !important;
+            }
+
+            .page-header {
+                padding: 25px 15px !important;
+            }
+
+            .page-header h1 {
+                font-size: 1.6rem !important;
+            }
+
+            .operations-grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            .workflow-steps {
+                gap: 10px;
+            }
+
+            .workflow-arrow {
+                display: none;
+            }
+
+            .step-number {
+                width: 45px !important;
+                height: 45px !important;
+                font-size: 1.1rem !important;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                border-right: none;
+                border-bottom: 2px solid #00d9ff;
+                margin-bottom: 20px;
+            }
+
+            .main-content {
+                margin-left: 0 !important;
+                padding: 15px !important;
+            }
+
+            .sidebar nav ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                padding: 0 10px;
+            }
+
+            .sidebar nav li {
+                margin-bottom: 0 !important;
+                flex: 1;
+                min-width: 120px;
+            }
+
+            .sidebar nav a {
+                padding: 10px 8px !important;
+                font-size: 0.85rem;
+            }
+
+            .sidebar nav i {
+                font-size: 1rem !important;
+            }
+
+            .sidebar a[href="Userpage.html"] div:first-child {
+                width: 35px !important;
+                height: 35px !important;
+            }
+
+            .page-header h1 {
+                font-size: 1.3rem !important;
+            }
+
+            .workflow-section {
+                padding: 15px !important;
+                margin-bottom: 25px !important;
+            }
+
+            .operation-card {
+                padding: 15px !important;
+            }
+
+            .operation-card-icon {
+                font-size: 2rem !important;
+            }
+
+            .step-badge {
+                font-size: 0.7rem !important;
+                padding: 5px 8px !important;
+            }
+
+            h2 {
+                font-size: 1.3rem !important;
+            }
+        }
+    </style> 
+                 
+</body>
+
+</html>
